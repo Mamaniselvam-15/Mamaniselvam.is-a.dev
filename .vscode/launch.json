@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Mamani Portfolio",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm.cmd run dev -- --port 3000",
+      "cwd": "${workspaceFolder}/portfolio",
+      "serverReadyAction": {
+        "pattern": "Ready in",
+        "uriFormat": "http://localhost:3000",
+        "action": "openExternally"
+      }
+    }
+  ]
+}
