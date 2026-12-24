@@ -84,6 +84,10 @@ The portfolio presents detailed project case studies, technical expertise, educa
 
 ## Getting Started
 
+**[Visit the live portfolio at mamaniselvam.is-a.dev](https://mamaniselvam.is-a.dev/)**
+
+### Run locally
+
 ```bash
 git clone https://github.com/Mamaniselvam-15/Mamaniselvam.is-a.dev.git
 cd Mamaniselvam.is-a.dev/portfolio
@@ -91,7 +95,7 @@ npm install
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000) in your browser.
+Open the local URL printed by `npm run dev` in your browser.
 
 To build the project:
 
