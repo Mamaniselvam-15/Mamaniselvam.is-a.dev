@@ -34,13 +34,13 @@ jobs:
           cache-dependency-path: portfolio/package-lock.json
       - name: Install dependencies
         run: npm ci
-      - name: Check installed Next.js static export guidance
-        run: |
-          find node_modules/next/dist/docs -iname '*static-export*.md*' -exec grep -iE 'route handler|force-static|output:|GET' {} \;
       - name: Build static Next.js website
         run: npm run build
       - name: Prepare deployment artifact
         run: |
+          test -s out/index.html
+          grep -F 'https://mamaniselvam.is-a.dev/sitemap.xml' out/robots.txt
+          grep -F 'https://mamaniselvam.is-a.dev/' out/sitemap.xml
           touch out/.nojekyll
           echo "mamaniselvam.is-a.dev" > out/CNAME
       - name: Set up Pages
