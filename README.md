@@ -1,92 +1,43 @@
-# Mamani Selvam R | Developer Portfolio
+# Mamani Selvam R · Developer Portfolio
 
-**[View live portfolio · mamaniselvam.is-a.dev](https://mamaniselvam.is-a.dev/)**
+**Full Stack Developer · B.Tech in Artificial Intelligence and Data Science · Class of 2027**
 
-**Artificial Intelligence & Data Science Undergraduate · Full Stack Developer**
+[View portfolio](https://mamaniselvam.is-a.dev/) · [Explore case studies](https://mamaniselvam.is-a.dev/#projects) · [LinkedIn](https://www.linkedin.com/in/mamani-selvam15) · [GitHub](https://github.com/Mamaniselvam-15)
 
-*Engineering intelligence. Building the future.*
+I’m an undergraduate at Sri Sairam Engineering College in Chennai. I build web applications and analytics tools that help people verify products, compare player performance and track personal finances. I’m open to internships and graduate roles in software engineering and applied data science.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mamaniselvam--15-181717?style=for-the-badge&logo=github)](https://github.com/Mamaniselvam-15)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mamani%20Selvam-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mamani-selvam15)
+## Selected projects
 
-## About Me
+| Project | What it does | Core technologies |
+| --- | --- | --- |
+| **[CryptographyScan](https://cryptographyscan.vercel.app/)** | Generates a barcode when a product is registered. A scan checks the product against its registration record and shows the verification result. | JavaScript, Node.js, Express, Ethereum, Solidity |
+| **T20 SquadIQ** | Automates player data collection and compares batting and bowling performance in interactive dashboards to help select a playing XI. | UiPath, Python, Pandas, Power BI |
+| **FinTrack** | Records income and expenses, charts spending patterns and shows progress toward savings goals. | React, Chart.js, Node.js, Express, PostgreSQL |
 
-I am pursuing a B.Tech in Artificial Intelligence and Data Science at Sri Sairam Engineering College, Chennai (2023–2027). I build practical digital solutions at the intersection of artificial intelligence, data science, blockchain and software engineering.
+The [project gallery](https://mamaniselvam.is-a.dev/#projects) includes a workflow diagram and a case study for each project. This repository contains the portfolio website itself.
 
-## Featured Projects
+## Experience and recognition
 
-### CryptographyScan — Blockchain-Based Product Authentication System
+- **Full Stack Development Intern** · June–August 2026 — Built FinTrack, connecting a React dashboard to an Express API and PostgreSQL database.
+- **UI/UX Design Intern** · June 2025 — Created wireframes and interactive prototypes and tested their usability.
+- **Competitions** — First prize at Hack-A-Tank 2.0 and second prize at Tech Arena in 2025. Finalist at the Bonfiglioli Hackathon in 2024.
 
-A web-based authentication system combining barcode generation, scanning and blockchain-based verification to support product authenticity, transparency and counterfeit detection.
+[View education and certifications](https://mamaniselvam.is-a.dev/#education) · [Get in touch](https://mamaniselvam.is-a.dev/#contact)
 
-- Product registration, barcode generation and scanning
-- Ethereum and Solidity-based authentication architecture
-- Frontend and backend integration and verification history
+## How the portfolio works
 
-**Stack:** HTML, CSS, JavaScript, Node.js, Express.js, Ethereum, Solidity.
+The site uses **Next.js, React and TypeScript** with **Tailwind CSS** for styling and **GSAP** for animation. Next.js exports the site as static files. The contact form opens the visitor’s email app with a draft ready to send.
 
-[Explore live project](https://cryptographyscan.vercel.app/)
-
-### T20 SquadIQ — Data-Driven T20 Team Selection
-
-Automated player data collection, batting and bowling performance analysis, and interactive dashboards to support playing XI selection.
-
-**Stack:** Python, Pandas, UiPath, Power BI.
-
-### FinTrack — Personal Finance & Savings Goal Tracker
-
-A full stack application for tracking income, expenses and savings goals with interactive financial visualizations.
-
-**Stack:** React, JavaScript, Chart.js, Node.js, Express.js, PostgreSQL.
-
-## Technical Expertise
-
-| Area | Technologies |
+| Source | Purpose |
 | --- | --- |
-| Programming | Python, C, Java, JavaScript, SQL |
-| Frontend | HTML5, CSS3, React |
-| Backend | Node.js, Express.js |
-| Databases | MySQL, MongoDB, PostgreSQL |
-| AI & Data Science | Machine learning fundamentals, Pandas, generative AI, data analysis |
-| Blockchain | Ethereum, Solidity, cryptography fundamentals |
-| Analytics & Automation | Power BI, Excel, Chart.js, UiPath |
-| Design & Tools | Figma, GitHub, UI/UX design |
+| [`portfolio/data/content.ts`](portfolio/data/content.ts) | Profile, project case studies, experience and credentials |
+| [`portfolio/components/Projects.tsx`](portfolio/components/Projects.tsx) | Project gallery, workflow diagrams and case study interactions |
+| [`portfolio/components/Closing.tsx`](portfolio/components/Closing.tsx) | Contact form and footer links |
+| [`portfolio/next.config.mjs`](portfolio/next.config.mjs) | Static export and image settings |
 
-## Experience
+## Run locally
 
-- **Full Stack Development Intern** — June–August 2026; developed FinTrack.
-- **UI/UX Design Intern** — June 2025; worked on wireframes, interactive prototypes and usability testing.
-
-## Achievements
-
-- First Prize — Hack-A-Tank 2.0 (2025)
-- Second Prize — Tech Arena (2025)
-- Finalist — Bonfiglioli Hackathon (2024)
-
-## Certifications
-
-| Provider | Courses |
-| --- | --- |
-| NPTEL | Python for Data Science, Machine Learning, Cloud Computing |
-| GUVI | Big Data & Analytics, Fundamentals of Generative AI |
-| Cisco | Networking Basics, Data Science Essentials |
-| IBM | Generative AI for Software Development |
-
-## Portfolio Architecture
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=gsap)
-
-The portfolio presents detailed project case studies, technical expertise, education, experience, achievements and certifications through a responsive interface with interactive animations.
-
-## Getting Started
-
-**[Visit the live portfolio at mamaniselvam.is-a.dev](https://mamaniselvam.is-a.dev/)**
-
-### Run locally
+With Node.js and npm installed, run these commands from a terminal.
 
 ```bash
 git clone https://github.com/Mamaniselvam-15/Mamaniselvam.is-a.dev.git
@@ -95,25 +46,15 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by `npm run dev` in your browser.
+Open the address printed in the terminal, usually [localhost:3000](http://localhost:3000).
 
-To build the project:
+### Build and preview
+
+From the same `portfolio/` directory, stop the development server and run both commands in order.
 
 ```bash
 npm run build
+npm run preview
 ```
 
-## Open to Opportunities
-
-AI/ML engineering, data science, full stack development, software engineering, blockchain development and technology collaborations.
-
-## Connect
-
-- [GitHub](https://github.com/Mamaniselvam-15)
-- [LinkedIn](https://www.linkedin.com/in/mamani-selvam15)
-
----
-
-*Learn continuously. Build purposefully. Innovate responsibly.*
-
-© 2026 Mamani Selvam R.
+The build writes the static site to `portfolio/out/`. The preview command serves that directory locally. Rebuild after changing content or assets to see those changes in the preview.
