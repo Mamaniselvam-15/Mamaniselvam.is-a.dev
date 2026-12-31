@@ -46,7 +46,7 @@ npm install
 npm run dev
 ```
 
-Open the address printed in the terminal, usually [localhost:3000](http://localhost:3000).
+Open the address printed in the terminal, usually [mamaniselvam.is-a.dev/](mamaniselvam.is-a.dev/).
 
 ### Build and preview
 
