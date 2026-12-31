@@ -1,4 +1,4 @@
-# Mamani Selvam R · Developer Portfolio
+# MAMANI SELVAM R · Developer Portfolio
 
 **Full Stack Developer · B.Tech in Artificial Intelligence and Data Science · Class of 2027**
 
