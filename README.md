@@ -46,7 +46,7 @@ npm install
 npm run dev
 ```
 
-Open the address printed in the terminal, usually [mamaniselvam.is-a.dev/](mamaniselvam.is-a.dev/).
+For local development, open the URL printed in the terminal. For the live portfolio, visit [mamaniselvam.is-a.dev](https://mamaniselvam.is-a.dev/).
 
 ### Build and preview
 
