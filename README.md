@@ -10,7 +10,7 @@ I’m an undergraduate at Sri Sairam Engineering College in Chennai. I build web
 
 | Project | What it does | Core technologies |
 | --- | --- | --- |
-| **[CryptographyScan](https://cryptographyscan.vercel.app/)** | Generates a barcode when a product is registered. A scan checks the product against its registration record and shows the verification result. | JavaScript, Node.js, Express, Ethereum, Solidity |
+| **[CryptographyScan](https://cryptographyscan-dev.vercel.app/)** | Generates a barcode when a product is registered. A scan checks the product against its registration record and shows the verification result. | JavaScript, Node.js, Express, Ethereum, Solidity |
 | **T20 SquadIQ** | Automates player data collection and compares batting and bowling performance in interactive dashboards to help select a playing XI. | UiPath, Python, Pandas, Power BI |
 | **FinTrack** | Records income and expenses, charts spending patterns and shows progress toward savings goals. | React, Chart.js, Node.js, Express, PostgreSQL |
 
