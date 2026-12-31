@@ -62,7 +62,7 @@ export const projects: Project[] = [
     category: "Blockchain · Cryptography · Full Stack Development",
     tagline: "Building digital trust in a world of counterfeit products.",
     short: "A web-based product authentication system that combines barcode generation, scanning and blockchain-based verification to support product authenticity, transparency and counterfeit detection.",
-    live: "https://cryptographyscan.vercel.app/",
+    live: "https://cryptographyscan-dev.vercel.app/",
     stack: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "Ethereum", "Solidity"],
     flow: ["Register", "Barcode", "Scan", "Verify", "Result"],
     cta: "Explore Case Study",
